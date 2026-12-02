@@ -1,0 +1,1 @@
+{ "name": "usage-band", "version": "0.1.0", "description": "A row above the prompt with the 5-hour and weekly usage limits and the current context tokens." }
