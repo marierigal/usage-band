@@ -27,3 +27,7 @@ claude plugin install usage-band --marketplace marierigal/usage-band
 ```
 
 In the desktop app, where `/plugin` does not run: click + next to the prompt box, then Plugins, Add marketplace with `marierigal/usage-band`, then Add plugin.
+
+## License
+
+MIT
